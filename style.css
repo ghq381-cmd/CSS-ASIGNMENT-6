@@ -1,0 +1,37 @@
+body{
+    margin: 34px;
+}
+/* 
+th{
+    background-color: black;
+    color: white;
+} */
+
+.table{
+    width: 100%;
+    /* border: 1px solid black;
+    border: 2px solid aquamarine; */
+    /* border-color: aquamarine; */
+}
+
+
+
+th{
+    /* border: 1px solid black; */
+    background-color: black;
+    color: white;
+}
+
+td{
+    /* border: 1px solid black; */
+    border: 1px solid black;
+}
+
+.color1{
+    background-color: rgb(233, 233, 233);
+}
+
+
+.color2{
+    background-color: rgb(233, 233, 233);
+}
